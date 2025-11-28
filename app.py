@@ -3,7 +3,7 @@ import streamlit as st
 import pickle
 import os
 import random
-
+import pandas as pd
 
 st.set_page_config(
     page_title="Cricket Score Predictor",
